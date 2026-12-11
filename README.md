@@ -258,8 +258,13 @@ Author and academic context
 ---------------------------
 
 Author: Shreyash Narayane
+
 Course: 94693 - Big Data Engineering
+
 Program: Master of Data Science and Innovation
-Institution: University of Technology Sydney
+
+University/Institution: University of Technology Sydney
+
 Term: Spring 2025
+
 Google Drive Assignment link: https://docs.google.com/document/d/1uMOXHb7l_3FgHqYELd8URxId4m4yE8Ei/edit
